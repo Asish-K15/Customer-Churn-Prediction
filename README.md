@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Churn Prediction using Machine Learning
 
 ## Project Overview
@@ -190,3 +191,7 @@ Run all cells to:
 B.Tech Computer Science Engineering
 
 Centurion University of Technology and Management
+=======
+# Customer-Churn-Prediction
+AVA intern major project 
+>>>>>>> 16d5b3531c0a1c16d210efecd094f7f2bea95ee8
